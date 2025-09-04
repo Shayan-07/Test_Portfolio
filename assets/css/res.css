@@ -1,0 +1,321 @@
+/* ################################################             Wrapper Setup                 ################################################# */
+
+@media (min-width: 480px) {
+    .wrapper {
+        max-width: 460px;
+    }
+}
+
+@media (min-width: 540px) {
+    .wrapper {
+        max-width: 500px;
+    }
+}
+
+@media (min-width: 576px) {
+    .wrapper {
+        max-width: 540px;
+    }
+}
+
+@media (min-width: 768px) {
+    .wrapper {
+        max-width: 720px;
+    }
+}
+
+@media (min-width: 992px) {
+    .wrapper {
+        max-width: 960px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .wrapper {
+        max-width: 1140px;
+    }
+
+}
+
+@media (min-width: 1400px) {
+    .wrapper {
+        max-width: 1320px;
+    }
+}
+
+
+
+/* ################################################             Responsive                 ################################################# */
+
+@media (max-width: 1200px) {
+
+    :root {
+        font-size: 52.5%;
+    }
+
+    .testimonial{
+        margin-bottom: calc((-22px) - 0.6rem);
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    :root {
+        font-size: 48%;
+    }
+
+    .myBtn{
+        font-size: 1.5rem;
+    }
+
+    .aboutInfo {
+        background: url(../img/about-bg.png) no-repeat left bottom;
+        background-size: 550px;
+    }
+
+    .serviceLeft {
+        padding: 1.5rem 3rem !important;
+    }
+
+    .flexCards {
+        flex-wrap: wrap;
+    }
+
+    .testimonial{
+        margin-bottom: calc((-21px) - 0.6rem);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    :root {
+        font-size: 42.5%;
+    }
+
+    .navbar{
+        margin-bottom: 2rem;
+    }
+
+    .heroSect .heroUl{
+        flex-direction: column;
+    }
+
+    .heroPara{
+        width: 70%;
+        margin: auto;
+        text-align: center;
+    }
+
+    .heroCard{
+        display: flex;
+        flex-direction: column;
+       align-items: center;
+    }
+
+    .xsText {
+        font-size: 1.4rem;
+    }
+
+    .navbar .wrapper{
+        align-items: center;
+    }
+
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        cursor: pointer;
+    }
+
+    .bar {
+        display: block;
+        height: 3px;
+        width: 20px;
+        border-radius: 6px;
+        background: #30373E;
+        opacity: 1;
+    }
+
+    .nav {
+        position: absolute;
+        flex-direction: column;
+        background: #fff;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        transform: translateX(calc(100% + 1rem + 15px));
+        background: #fff;
+        width: 40vw;
+        padding: 6rem 0 2rem 0;
+        box-shadow: -1px 1px 15px #aaa;
+        transition: all 0.5s ease-in-out;
+    }
+
+    .closeBtn {
+        position: absolute;
+        cursor: pointer;
+        display: block;
+        top: 10px;
+        left: 10px;
+        width: 4rem;
+        height: 4rem;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59L7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12L5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .aboutInfo {
+        background: url(../img/about-bg.png) no-repeat top right -85px;
+        background-size: 450px;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 27rem !important;
+    }
+
+    .aboutIntro h3 span {
+        display: block;
+    }
+
+    .aboutContext ul li.self-end {
+        align-self: flex-start;
+        margin-left: 1.5rem;
+    }
+
+    .service .wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+    }
+
+    .serviceLeft {
+        gap: 4rem !important;
+    }
+
+    .workIntro {
+        display: flex !important;
+        flex-direction: column-reverse;
+    }
+
+    .workIntro div:first-child {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+    }
+
+    .workIntro div:last-child {
+        align-items: center;
+    }
+
+    .workIntro div:last-child h3 {
+        text-align: center;
+    }
+
+    .workCard ul.gap-10 {
+        flex-direction: column;
+        padding: 0 15rem;
+    }
+
+    .workoutro ul li:first-child {
+        width: 70% !important;
+    }
+
+    .workoutro ul li:last-child,
+    .footer ul li:first-child {
+        width: 40% !important;
+    }
+
+    .pricing .wrapper ,
+    .project .wrapper{
+        padding: 0 15rem;
+    }
+
+    .testimonial{
+        margin-bottom: calc((-19px) - 0.6rem);
+    }
+
+    .testimonial .wrapper{
+        padding: 0 10rem;
+    }
+
+    .footer ul li:last-child {
+        width: 70% !important;
+    }
+
+}
+
+@media (max-width: 540px) {
+    
+    .navbar{
+        padding: 1rem 2rem;
+    }
+
+    .xsText {
+        font-size: 1.6rem;
+    }
+
+    .aboutInfo {
+        background-size: 350px;
+    }
+
+    .workoutro ul {
+        padding: 0 1.5rem;
+    }
+
+    .workCard ul.gap-10 {
+        padding: 7.5rem;
+    }
+
+    .hrFirst ul{
+        flex-direction: column;
+    }
+
+    .hrFirst ul li:first-child{
+        align-self: flex-start;
+    }
+
+    .testimonial .wrapper{
+        padding: 0 15rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    :root {
+        font-size: 28%;
+    }
+
+    .workoutro ul li:first-child {
+        width: 80% !important;
+        padding-bottom: 2.5rem;
+    }
+
+    .workoutro ul li:last-child,
+    .footer ul li:first-child {
+        width: 50% !important;
+    }
+
+    .footer ul li:last-child {
+        width: 80% !important;
+        padding-top: 2.5rem;
+    }
+
+    .pricing .wrapper ,
+    .project .wrapper{
+        padding: 0 10rem;
+    }
+    
+    .testimonial{
+        margin-bottom: calc((-17px) - 0.6rem);
+    }
+
+    .testimonial .swiper-slide{
+        margin-bottom: 2rem;
+    }
+
+    .testimonial .wrapper{
+        padding: 0 10rem;
+    }
+}

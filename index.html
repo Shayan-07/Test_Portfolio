@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Test Task</title>
+
+    <link rel="shortcut icon" href="assets/img/fav-icon.png" type="image/x-icon">
+
+    <!-- CSS CDN -->
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Swiper Slider Css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/res.css">
+
+</head>
+
+<body class="bg-[#F3F6FB]">
+
+    <!-- Loader -->
+    <div class="loaderCon">
+        <div class="loader">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+
+    <!-- Header Section -->
+    <header class="text-gray-600 body-font pb-8 bg-white rounded-3xl m-4 mt-0">
+        <!-- Navbar -->
+        <div class="navbar fixed bg-white">
+            <div class="wrapper flex flex-wrap flex-row justify-between py-4">
+                <div class="logo w-[17rem]">
+                    <a href="index.html"><img src="assets/img/logo.png" alt=""></a>
+                </div>
+
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+
+                <nav class="flex flex-wrap items-center text-base justify-center gap-12 nav">
+
+                    <div class="closeBtn"></div>
+
+                    <a href="#home" class="smlText darkColor relative activeLink">Home</a>
+                    <a href="#service" class="smlText darkColor relative">Service</a>
+                    <a href="#about" class="smlText darkColor relative">About</a>
+                    <a href="#work" class="smlText darkColor relative">Work</a>
+                    <a href="#pricing" class="smlText darkColor relative">Pricing</a>
+                    <a href="#testimonial" class="smlText darkColor relative">Testimonial</a>
+                    <button class="myBtn myBtnPri">
+                        Get In Touch
+                    </button>
+                </nav>
+            </div>
+        </div>
+        <!-- Hero Section -->
+        <section class="hero active-state" id="home">
+            <div class="wrapper flex flex-col gap-28">
+                <div class="heroSect">
+                    <ul class="heroUl flex gap-24 lg:gap-48 items-center">
+                        <li class="scroll-hide">
+                            <p class="xsText darkColor">Hi...</p>
+                            <p class="xsText darkColor">My name is <b>Muhammad Shayan</b></p>
+                            <h2 class="jumboText font-bold darkColor">UI/UX</h2>
+                        </li>
+                        <li class="hrFirst scroll-hide relative flex items-end">
+                            <img src="assets/img/hero.png" alt="" class="relative object-cover">
+                        </li>
+                        <li class="scroll-hide">
+                            <span class="myBtnDis lightColor xsText cursor-default">Innovation</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="heroSect">
+                    <ul class="heroUl flex gap-32 justify-between items-center">
+                        <li class="scroll-hide">
+                            <span class="lightColor xsText myBtnDis mb-10 mx-auto md:mx-0 cursor-default">Design</span>
+                            <p class="smlText darkColor heroPara">Simplifying complex ideas into clear and engaging
+                                interfaces, ensuring that every interaction is intuitive, efficient, and visually
+                                pleasing.</p>
+                        </li>
+                        <li class="scroll-hide -rotate-6 relative">
+                            <h2 class="jumboText themeBlue font-bold w-max px-4">Designer</h2>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="heroSect">
+                    <ul class="heroUl flex gap-16 justify-between items-center">
+                        <li class="w-full mx-6 bg-white">
+                            <ul class="heroCard">
+                                <li
+                                    class="flex bg-[#85A7D054] w-full p-10 rounded-[30px] justify-between items-center scroll-hide">
+                                    <h3 class="darkColor font-bold text-[65px] font-[Raleway,sans-serif]">35$/<span
+                                            class="lgText">hr</span></h3>
+                                    <ul class="flex flex-col gap-3">
+                                        <li>
+                                            <p class="py-1.5 px-8 rounded-xl bg-white w-max darkColor xsText">
+                                                Wireframes
+                                            </p>
+                                        </li>
+                                        <li>
+                                            <p class="py-1.5 px-8 rounded-xl bg-white w-max darkColor xsText">
+                                                Insights
+                                            </p>
+                                        </li>
+                                        <li>
+                                            <p class="py-1.5 px-8 rounded-xl bg-white w-max darkColor xsText">
+                                                Testimonials</p>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="flex gap-3 scroll-hide mt-16">
+                                    <button class="myBtn myBtnPri">Get in Touch</button>
+                                    <button class="myBtn myBtnSec">Show my Work</button>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="scroll-hide w-full mx-6 bg-white">
+                            <ul class="flex gap-4 heroProject bg-[#85A7D054] rounded-3xl py-3 px-6">
+                                <li class="flex flex-col gap-10">
+                                    <img src="assets/img/hero1.png" alt="">
+                                    <p class="darkColor smlText">Best Project on the years</p>
+                                </li>
+                                <li>
+                                    <img src="assets/img/hero2.png" alt="" class="w-full">
+                                </li>
+                                <li class="flex flex-col gap-10">
+                                    <a href="#" class="flex items-center gap-2">
+                                        <p class="smlText darkColor underline pl-2">View All</p>
+                                        <span class="-rotate-45 rounded-full py-2 px-3 arrow-icon">
+                                            <iconify-icon icon="cuida:arrow-right-outline"
+                                                class="themeBlue mdText"></iconify-icon>
+                                        </span>
+                                    </a>
+                                    <img src="assets/img/hero3.png" alt="">
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="scroll-hide">
+                            <ul>
+                                <li class="flex items-center gap-4">
+                                    <p class="smlText darkColor">Success project</p>
+                                    <h3 class="font-[Raleway,sans-sarif] lgText themePurple font-bold">250+</h3>
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <h3 class="font-[Raleway,sans-sarif] lgText themePurple font-bold">160+</h3>
+                                    <p class="smlText darkColor">Recent Clients</p>
+                                </li>
+                                <li class="flex items-center gap-4">
+                                    <p class="smlText darkColor">Happy Clients</p>
+                                    <h3 class="font-[Raleway,sans-sarif] lgText themePurple font-bold">95%</h3>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </header>
+
+
+    <!-- Service Section -->
+    <section class="service mt-10 active-state px-8" id="service">
+        <div class="wrapper grid grid-cols-2 gap-5">
+            <div class="serviceLeft flex flex-col rounded-3xl py-10 px-16 h-max gap-32 scroll-hide">
+                <div class="flex flex-col items-end">
+                    <p class="smlText themeBlue title">Services</p>
+                    <h3 class="xlText darkColor pb-10">Explore My <br><span
+                            class="themePurple font-bold">Services</span>
+                    </h3>
+                </div>
+                <ul>
+                    <li class="inline-block myBtn serviceBtnPri">
+                        <span>USER EXPERIENCE</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnSec">
+                        <span>AGENCY WEBSITE</span>
+                    </li>
+                    <li class="inline-block myBtn lightColor bg-[#0085FF]">
+                        <span>WIRE FRAMING</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnSec">
+                        <span>MOBILE</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnSec">
+                        <span>VISUAL DESIGN</span>
+                    </li>
+                    <li class="inline-block myBtn bg-[#0085FF] lightColor">
+                        <span>CREATIVITY</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnSec">
+                        <span>PROTOTYPING</span>
+                    </li>
+                    <li class="inline-block myBtn bg-[#0085FF70]">
+                        <span>STARTUP</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnSec">
+                        <span>IDEAS</span>
+                    </li>
+                    <li class="inline-block myBtn bg-[#0085FF70]">
+                        <span>USER INTERFACE</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnSec">
+                        <span>WEB APP</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnPri">
+                        <span>WEB DESIGN</span>
+                    </li>
+                    <li class="inline-block myBtn serviceBtnSec">
+                        <span>BRAND DESIGN</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="serviceRight h-max">
+                <ul class="flex flex-col gap-5 serviceCard">
+                    <li class="relative overflow-hidden rounded-3xl py-5 px-10 flex flex-col gap-10 scroll-hide">
+                        <div class="serviceHead flex justify-between gap-20">
+                            <h3 class="lgText darkColor">User Research & Analysis</h3>
+                            <span class="-rotate-45">
+                                <iconify-icon icon="cuida:arrow-right-outline"
+                                    class="themePurple lgText"></iconify-icon>
+                            </span>
+                        </div>
+                        <p class="smlText darkColor text-end">Crafting aesthetically pleasing and intuitive interfaces
+                            that Ensure seamless user experiences.</p>
+                    </li>
+                    <li class="relative overflow-hidden rounded-3xl py-5 px-10 flex flex-col gap-10 scroll-hide">
+                        <div class="serviceHead flex justify-between gap-20">
+                            <h3 class="lgText darkColor">Wireframing & Prototyping</h3>
+                            <span class="-rotate-45">
+                                <iconify-icon icon="cuida:arrow-right-outline"
+                                    class="themePurple lgText"></iconify-icon>
+                            </span>
+                        </div>
+                        <p class="smlText darkColor text-end">Creating low-fidelity layouts and interactive prototypes
+                            to visualize design concepts and user flows.</p>
+
+                    </li>
+                    <li class="relative overflow-hidden rounded-3xl py-5 px-10 flex flex-col gap-10 scroll-hide">
+                        <div class="serviceHead flex justify-between gap-20">
+                            <h3 class="lgText darkColor">Visual & Interaction Design</h3>
+                            <span class="-rotate-45">
+                                <iconify-icon icon="cuida:arrow-right-outline"
+                                    class="themePurple lgText"></iconify-icon>
+                            </span>
+                        </div>
+                        <p class="smlText darkColor text-end">Crafting aesthetically pleasing and intuitive interfaces
+                            that ensure seamless user experiences.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about mt-10 active-state px-8" id="about">
+        <div class="wrapper">
+            <div class="aboutInfo grid grid-cols-2 gap-8 bg-black py-16 px-24 rounded-3xl mb-8">
+                <div class="aboutIntro scroll-hide">
+                    <p class="smlText themeBlue title">About Me</p>
+                    <h3 class="lgText lightColor">Meet the Mind <span class="font-bold">Behind the Work</span></h3>
+                </div>
+                <div class="aboutContext">
+                    <ul class="flex flex-col gap-16">
+                        <li class="self-end scroll-hide">
+                            <span class="figmaIcon flex w-max py-4 px-8"><iconify-icon icon="logos:figma"
+                                    class="xlText"></iconify-icon></span>
+                        </li>
+                        <li class="scroll-hide">
+                            <p class="smlText lightColor text-center md:text-end">Hi, I’m <b>Muhammad Shayan</b>, a designer who
+                                thrives on transforming ideas into engaging designs. From wireframes to polished
+                                visuals, I focus on blending functionality with aesthetics to deliver exceptional
+                                results.</p>
+                        </li>
+                        <li class="scroll-hide">
+                            <ul class="flex gap-10 justify-center md:justify-between">
+                                <li class="flex flex-col items-center">
+                                    <h3 class="font-[Raleway,sans-sarif] lgText font-bold lightColor">250<span
+                                            class="themeBlue font-normal">+</span></h3>
+                                    <p class="smlText lightColor">Success project</p>
+                                </li>
+                                <li class="flex flex-col items-center">
+                                    <h3 class="font-[Raleway,sans-sarif] lgText font-bold lightColor">160<span
+                                            class="themeBlue font-normal">+</span></h3>
+                                    <p class="smlText lightColor">Recent Clients</p>
+                                </li>
+                                <li class="flex flex-col items-center">
+                                    <h3 class="font-[Raleway,sans-sarif] lgText font-bold lightColor">95%<span
+                                            class="themeBlue font-normal">+</span></h3>
+                                    <p class="smlText lightColor">Happy Clients</p>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="scroll-hide">
+                            <ul class="flex flex-wrap gap-8 justify-center md:justify-between">
+                                <li class="inline-block myBtn bg-[#242424]">
+                                    <span class="smlText lightColor">Design</span>
+                                </li>
+                                <li class="inline-block myBtn bg-[#242424]">
+                                    <span class="smlText lightColor">User Experience</span>
+                                </li>
+                                <li class="inline-block myBtn bg-[#242424]">
+                                    <span class="smlText lightColor">Insights</span>
+                                </li>
+                                <li class="inline-block myBtn bg-[#242424]">
+                                    <span class="smlText lightColor">Prototypes</span>
+                                </li>
+                                <li class="inline-block myBtn bg-[#242424]">
+                                    <span class="smlText lightColor">Intuitive Interfaces</span>
+                                </li>
+                                <li class="inline-block myBtn bg-[#242424]">
+                                    <span class="smlText lightColor">High-Fidelity Design</span>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+    </section>
+
+
+    <!-- Work Section -->
+    <section class="work mt-10 active-state" id="work">
+        <div class="wrapper ">
+            <div class="workIntro bg-white grid py-10 px-16 rounded-3xl mb-10">
+                <div>
+                    <iconify-icon icon="material-symbols:gesture-rounded"
+                        class="jumboText text-[#E1E0E0]"></iconify-icon>
+                    <p class="smlText darkColor">I take a user-focused approach, starting with research to understand
+                        needs and goals. Through collaboration, wireframes, and refined designs, I create impactful,
+                        functional, and visually engaging solutions.</p>
+                </div>
+                <div class="flex flex-col items-end">
+                    <p class="smlText themeBlue title">How I Work</p>
+                    <h3 class="xlText darkColor pb-10 text-end">My Excellent
+                        <span class="themePurple font-bold">Approach</span>
+                    </h3>
+                </div>
+            </div>
+            <div class="workCard mb-10">
+                <ul class="flex gap-10">
+                    <li class="bg-white rounded-3xl h-max py-10 px-12 flex flex-col gap-5 scroll-hide">
+                        <img src="assets/img/work1.png" alt="">
+                        <h3 class="mdText darkColor font-[500]">Custom User Designs</h3>
+                        <p class="xsText darkColor">I create tailored designs that resonate with your audience and
+                            meet their needs.</p>
+                    </li>
+                    <li class="rounded-3xl h-max scroll-hide">
+                        <ul class="flex flex-col gap-5">
+                            <li class="grid items-center gap-8 bg-white rounded-3xl">
+                                <div class="pl-5">
+                                    <h3 class="mdText darkColor font-[500]">Proven Results</h3>
+                                    <p class="xsText darkColor">Trusted by over 160+, my designs consistently drive
+                                        engagement and conversions.</p>
+                                </div>
+                                <div>
+                                    <img src="assets/img/work2.png" alt="" class="w-full py-8">
+                                </div>
+                            </li>
+                            <li class="grid items-center gap-8 bg-white rounded-3xl">
+                                <div>
+                                    <img src="assets/img/work3.png" alt="" class="w-full">
+                                </div>
+                                <div class="pr-5">
+                                    <h3 class="mdText darkColor font-[500]">Transparent Process</h3>
+                                    <p class="xsText darkColor">No surprises—just high-quality work delivered on time.
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="bg-white rounded-3xl h-max py-10 px-12 flex flex-col gap-5 scroll-hide">
+                        <img src="assets/img/work4.png" alt="">
+                        <h3 class="mdText darkColor font-[500]">Affordable Packages</h3>
+                        <p class="xsText darkColor">Offering flexible design solutions starting at just $300 to fit
+                            your budget.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="project py-10 rounded-3xl mx-4 mb-10">
+            <div class="wrapper">
+                <div class="flex flex-col text-center items-center scroll-hide">
+                    <p class="smlText themeBlue title">My Work</p>
+                    <h3 class="xlText darkColor pb-10">Designs That <br> <span class="themePurple font-bold">Solve
+                            Problems</span>
+                    </h3>
+                </div>
+                <div class="flexCards flex justify-center">
+                    <div class="projectCard p-4 xl:w-1/3 md:w-1/2 w-full scroll-hide">
+                        <span class="w-full h-[40rem] bg-white rounded-t-3xl w-full block"></span>
+                        <div class="projectInfo flex flex-col gap-8 bg-white rounded-b-3xl py-4 px-8 mt-3">
+                            <ul class="flex gap-2">
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">Figma</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">HTML</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">JS</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">PHP</li>
+                            </ul>
+                            <ul class="flex justify-between items-center">
+                                <li>
+                                    <p class="xsText darkColor">Built To Launch</p>
+                                    <p class="smlText darkColor font-bold">6 weeks</p>
+                                </li>
+                                <li>
+                                    <a href="#" class="flex items-center gap-1">
+                                        <p class="xsText darkColor">Visit Website</p>
+                                        <span class="-rotate-45"><iconify-icon icon="cuida:arrow-right-outline"
+                                                class="darkColor smlText"></iconify-icon></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="projectCard p-4 xl:w-1/3 md:w-1/2 w-full scroll-hide">
+                        <span class="w-full h-[40rem] bg-white rounded-t-3xl w-full block"></span>
+                        <div class="projectInfo flex flex-col gap-8 bg-white rounded-b-3xl py-4 px-8 mt-3">
+                            <ul class="flex gap-2">
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">Figma</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">HTML</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">JS</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">PHP</li>
+                            </ul>
+                            <ul class="flex justify-between items-center">
+                                <li>
+                                    <p class="xsText darkColor">Built To Launch</p>
+                                    <p class="smlText darkColor font-bold">6 weeks</p>
+                                </li>
+                                <li>
+                                    <a href="#" class="flex items-center gap-1">
+                                        <p class="xsText darkColor">Visit Website</p>
+                                        <span class="-rotate-45"><iconify-icon icon="cuida:arrow-right-outline"
+                                                class="darkColor smlText"></iconify-icon></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="projectCard p-4 xl:w-1/3 md:w-1/2 w-full scroll-hide">
+                        <span class="w-full h-[40rem] bg-white rounded-t-3xl w-full block"></span>
+                        <div class="projectInfo flex flex-col gap-8 bg-white rounded-b-3xl py-4 px-8 mt-3">
+                            <ul class="flex gap-2">
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">Figma</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">HTML</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">JS</li>
+                                <li class="myBtn bg-[#0085FF15] darkColor h-max">PHP</li>
+                            </ul>
+                            <ul class="flex justify-between items-center">
+                                <li>
+                                    <p class="xsText darkColor">Built To Launch</p>
+                                    <p class="smlText darkColor font-bold">6 weeks</p>
+                                </li>
+                                <li>
+                                    <a href="#" class="flex items-center gap-1">
+                                        <p class="xsText darkColor">Visit Website</p>
+                                        <span class="-rotate-45"><iconify-icon icon="cuida:arrow-right-outline"
+                                                class="darkColor smlText"></iconify-icon></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <button class="myBtn myBtnPri mt-10 mx-auto block w-max">View All</button>
+            </div>
+        </div>
+        <div class="workoutro py-20 rounded-3xl mx-4">
+            <div class="wrapper">
+                <ul class="flex flex-col justify-between gap-24">
+                    <li class="scroll-hide">
+                        <h3 class="xlText lightColor">Ready to Create Your <b>Amazing Ideas</b></h3>
+                    </li>
+                    <li class="scroll-hide">
+                        <p class="smlText lightColor pb-4">I’m always excited to discuss new opportunities and
+                            collaborations. Feel free to reach out.</p>
+                        <button class="myBtn myBtnPri">Get in Touch</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Pricing Section -->
+    <section class="pricing mt-16 active-state" id="pricing">
+        <div class="wrapper">
+            <div class="flex flex-col items-center text-center scroll-hide">
+                <p class="smlText themeBlue title">Pricing Plans</p>
+                <h3 class="xlText darkColor pb-10">Transparent & Affordable <br>
+                    <span class="themePurple font-bold">Pricing Plans</span>
+                </h3>
+            </div>
+
+            <div class="flexCards flex -m-4 py-24 justify-center">
+                <div class="p-4 xl:w-1/3 md:w-1/2 w-full scroll-hide">
+                    <div
+                        class="h-full p-16 border border-gray-150 rounded-3xl flex flex-col relative overflow-hidden bg-[#f6faff]">
+                        <h2 class="smlText darkColor mb-1 font-medium mb-3">Starter Package</h2>
+                        <h2
+                            class="lgText darkColor pb-14 mb-20 leading-none border-b border-gray-200 font-bold font-[Raleway,sans-sarif]">
+                            $300</h2>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>Upto 5 sections
+                        </p>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>Responsive Design
+                        </p>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>Basic Interaction Design
+                        </p>
+                        <p class="flex items-center smlText darkColor">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>One Round of Revision
+                        </p>
+                        <button class="myBtn myBtnSec mt-20">Select Plan</button>
+                    </div>
+                </div>
+                <div class="p-4 xl:w-1/3 md:w-1/2 w-full scroll-hide">
+                    <div
+                        class="h-full p-16 border border-[#DFE2FF] rounded-3xl flex flex-col relative overflow-hidden bg-[#DFE2FF]">
+                        <h2 class="smlText darkColor mb-1 font-medium mb-3">Basic Plan</h2>
+                        <h2
+                            class="lgText darkColor pb-14 mb-20 leading-none border-b border-white font-bold font-[Raleway,sans-sarif]">
+                            $490</h2>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>Upto 7 sections
+                        </p>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>Interactive Elements
+                        </p>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>Clikable Prototypes
+                        </p>
+                        <p class="flex items-center smlText darkColor">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="smmdxt darkColor"></iconify-icon>
+                            </span>Two Rounds of Revision
+                        </p>
+                        <button class="myBtn myBtnPri mt-20">Select Plan</button>
+                    </div>
+                </div>
+                <div class="p-4 xl:w-1/3 md:w-1/2 w-full scroll-hide">
+                    <div
+                        class="h-full p-16 border border-gray-150 rounded-3xl flex flex-col relative overflow-hidden bg-[#f6faff]">
+                        <h2 class="smlText darkColor mb-1 font-medium mb-3">Premium Package</h2>
+                        <h2
+                            class="lgText darkColor pb-14 mb-20 leading-none border-b border-gray-200 font-bold font-[Raleway,sans-sarif]">
+                            $600</h2>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="mdText darkColor"></iconify-icon>
+                            </span>Upto 10 sections
+                        </p>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="mdText darkColor"></iconify-icon>
+                            </span>Multi-Page Expansion
+                        </p>
+                        <p class="flex items-center smlText darkColor mb-3">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="mdText darkColor"></iconify-icon>
+                            </span>Developer-Ready Files
+                        </p>
+                        <p class="flex items-center smlText darkColor">
+                            <span class="mr-3">
+                                <iconify-icon icon="tabler:check" class="mdText darkColor"></iconify-icon>
+                            </span>Three Rounds of Revision
+                        </p>
+                        <button class="myBtn myBtnSec mt-20">Select Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Testimonial Section -->
+    <section class="testimonial active-state" id="testimonial">
+        <div class="wrapper">
+            <div class="flex flex-col items-center text-center scroll-hide">
+                <p class="smlText themeBlue title">Testimonials</p>
+                <h3 class="xlText darkColor pb-10">Some Words From <br>
+                    <span class="themePurple font-bold">My Clients</span>
+                </h3>
+            </div>
+
+            <div class="swiper">
+                <div class="swiper-wrapper text-center pb-20">
+                    <div class="swiper-slide">
+                        <div class="flex flex-col bg-white rounded-3xl px-16 py-10 gap-10">
+                            <div class="rounded-full overflow-hidden w-28 h-28">
+                                <img src="assets/img/testimonial1.png" alt="" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex flex-col gap-8 text-start">
+                                <p class="smlText darkColor">
+                                    UI/UX expert enhanced text-center user engagement significantly. Seamless navigation
+                                    and captivating interface. A game-changer!
+                                </p>
+                                <span class="xsText darkColor opacity-75">Sarah</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="flex flex-col bg-white rounded-3xl px-16 py-10 gap-10">
+                            <div class="rounded-full overflow-hidden w-28 h-28">
+                                <img src="assets/img/testimonial2.png" alt="" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex flex-col gap-8 text-start">
+                                <p class="smlText darkColor">
+                                    Product designer transformed our vision into reality with precision and creativity.
+                                    Highly recommend for top-notch designs!
+                                </p>
+                                <span class="xsText darkColor opacity-75">Sukarya Masiony</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="flex flex-col bg-white rounded-3xl px-16 py-10 gap-10">
+                            <div class="rounded-full overflow-hidden w-28 h-28">
+                                <img src="assets/img/testimonial3.png" alt="" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex flex-col gap-8 text-start">
+                                <p class="smlText darkColor">
+                                    Motion designer brought our brand to life with dynamic visuals. Stunning animations
+                                    captivated our audience. Exceptional talent!
+                                </p>
+                                <span class="xsText darkColor opacity-75">Michael</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="flex flex-col bg-white rounded-3xl px-16 py-10 gap-10">
+                            <div class="rounded-full overflow-hidden w-28 h-28">
+                                <img src="assets/img/testimonial1.png" alt="" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex flex-col gap-8 text-start">
+                                <p class="smlText darkColor">
+                                    UI/UX expert enhanced text-center user engagement significantly. Seamless navigation
+                                    and captivating interface. A game-changer!
+                                </p>
+                                <span class="xsText darkColor opacity-75">Sarah</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="flex flex-col bg-white rounded-3xl px-16 py-10 gap-10">
+                            <div class="rounded-full overflow-hidden w-28 h-28">
+                                <img src="assets/img/testimonial2.png" alt="" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex flex-col gap-8 text-start">
+                                <p class="smlText darkColor">
+                                    Product designer transformed our vision into reality with precision and creativity.
+                                    Highly recommend for top-notch designs!
+                                </p>
+                                <span class="xsText darkColor opacity-75">Sukarya Masiony</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="flex flex-col bg-white rounded-3xl px-16 py-10 gap-10">
+                            <div class="rounded-full overflow-hidden w-28 h-28">
+                                <img src="assets/img/testimonial3.png" alt="" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex flex-col gap-8 text-start">
+                                <p class="smlText darkColor">
+                                    Motion designer brought our brand to life with dynamic visuals. Stunning animations
+                                    captivated our audience. Exceptional talent!
+                                </p>
+                                <span class="xsText darkColor opacity-75">Michael</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer class="footer py-20 rounded-3xl mx-4">
+        <div class="wrapper">
+            <ul class="flex flex-col justify-between">
+                <li class="scroll-hide">
+                    <p class="lgText darkColor">Transform Your Ideas into Extraordinary Designs.</p>
+                </li>
+                <li class="scroll-hide">
+                    <h3 class="jumboText">Reach Out Now</h3>
+                </li>
+            </ul>
+            <nav class="flex flex-wrap items-center text-base justify-center gap-24 mt-16">
+                <a href="#" class="smlText darkColor underline">About</a>
+                <a href="#" class="smlText darkColor underline">Service</a>
+                <a href="#" class="smlText darkColor underline">Work</a>
+                <a href="#" class="smlText darkColor underline">Blog</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+
+<!-- Js CDN -->
+
+<!--  Jquery Js  -->
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+<!-- Iconify Js -->
+<script src="https://code.iconify.design/iconify-icon/2.2.0/iconify-icon.min.js"></script>
+
+<!-- Swiper Slider Js -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Custom Js -->
+<script src="assets/js/script.js"></script>
+
+
+</html>

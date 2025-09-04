@@ -1,0 +1,615 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    font-size: 62.5%;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+
+    --darkColor: #30373E;
+    --lightColor: #fff;
+    --themePurple: #4A26FF;
+    --themeBlue: #0085FF;
+}
+
+/* ################################################             Utility Classes                 ################################################# */
+
+
+
+.lightColor {
+    color: var(--lightColor);
+}
+
+.darkColor {
+    color: var(--darkColor);
+}
+
+.themePurple {
+    color: var(--themePurple);
+}
+
+.themeBlue {
+    color: var(--themeBlue);
+}
+
+
+.myBtn {
+    padding: 1rem 1.75rem;
+    border-radius: 30px;
+    font-size: 1.4rem;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: .5s ease;
+    border: 1px solid;
+    z-index: 1;
+}
+
+.myBtn::before,
+.myBtn::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 50px;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    border-radius: 50%;
+    z-index: -1;
+    transition: 1.5s ease;
+}
+
+.myBtn::before {
+    top: -4rem;
+    left: -4rem;
+}
+
+.myBtn::after {
+    left: calc(100% + 4rem);
+    top: calc(100% + 4rem);
+}
+
+.myBtn:hover::before,
+.myBtn:hover::after {
+    height: 700px;
+    width: 700px;
+}
+
+.myBtn:active {
+    filter: brightness(.8);
+}
+
+.myBtnPri,
+.serviceBtnPri {
+    border-color: var(--themePurple);
+    background: var(--themePurple);
+    color: var(--lightColor);
+}
+
+.myBtnPri::before,
+.myBtnPri::after {
+    background-color: var(--lightColor);
+}
+
+.myBtnPri:hover {
+    color: var(--darkColor);
+    border-color: var(--darkColor);
+}
+
+.myBtnSec,
+.serviceBtnSec {
+    border-color: var(--darkColor);
+    background: transparent;
+    color: var(--darkColor);
+}
+
+.myBtnSec::before,
+.myBtnSec::after {
+    background-color: var(--themePurple);
+}
+
+.myBtnSec:hover {
+    color: var(--lightColor);
+}
+
+
+.myBtnDis {
+    display: block;
+    padding: 1rem 2.2rem;
+    background-color: #85A7D0;
+    border-radius: 30px 0 70px 30px;
+    width: max-content;
+    font-weight: bold;
+}
+
+.xsText {
+    font-size: 1.2rem;
+}
+
+.smlText {
+    font-size: 1.6rem;
+}
+
+.mdText {
+    font-size: 2rem;
+}
+
+.lgText {
+    font-size: 3.6rem;
+}
+
+.xlText {
+    font-size: 6rem;
+}
+
+.jumboText {
+    font-size: 12.8rem;
+}
+
+.title {
+    position: relative;
+    margin-left: 15px;
+}
+
+.title::before {
+    content: '';
+    position: absolute;
+    display: block;
+    padding: 0.25rem;
+    background: var(--themeBlue);
+    left: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 100%;
+}
+
+.wrapper {
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+
+/* ################################################             Loader Animation                 ################################################# */
+
+body{
+    animation: loadScroll 3.5s ease-in-out;
+}
+
+@keyframes loadScroll {
+    0%{
+        height: 100vh;
+        overflow-y: hidden;
+    }
+    99.99%{
+        height: 100vh;
+        overflow-y: hidden;
+    }
+    100%{
+        height: auto;
+        overflow-y: auto;
+    }
+}
+
+.loaderCon {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: #fff;
+    z-index: 110;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: loader 3.5s forwards ease-in-out;
+}
+
+.loader {
+    --color: #a5a5b0;
+    --size: 20rem;
+    width: var(--size);
+    height: var(--size);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    transform: rotate(-45deg);
+}
+
+.loader span {
+    width: 100%;
+    height: 100%;
+    background-color: var(--color);
+    animation: blink 0.6s alternate infinite linear;
+}
+
+.loader span:nth-child(1) {
+    animation-delay: 0ms;
+}
+
+.loader span:nth-child(2) {
+    animation-delay: 200ms;
+}
+
+.loader span:nth-child(3) {
+    animation-delay: 300ms;
+}
+
+.loader span:nth-child(4) {
+    animation-delay: 400ms;
+}
+
+.loader span:nth-child(5) {
+    animation-delay: 500ms;
+}
+
+.loader span:nth-child(6) {
+    animation-delay: 600ms;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 0.3;
+        transform: scale(0.5) rotate(5deg);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes loader {
+    0% {
+        opacity: 1;
+        z-index: 110;
+    }
+
+    92% {
+        opacity: 1;
+        z-index: 110;
+    }
+
+    99.99% {
+        z-index: 110;
+        display: flex;
+    }
+
+    100% {
+        opacity: 0;
+        z-index: -110;
+        display: none;
+    }
+}
+
+
+
+/* ################################################             Scroll Animation                 ################################################# */
+
+.scroll-hide {
+    opacity: 0;
+    transform: translateY(50%);
+    filter: blur(50%);
+    transition: opacity 0.4s ease-in-out,
+        transform 0.4s ease-in-out,
+        filter 0.4s ease-in-out;
+}
+
+.scroll-show {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+    transition: opacity 0.4s ease-in-out,
+        transform 0.4s ease-in-out,
+        filter 0.4s ease-in-out;
+}
+
+.scroll-hide:nth-child(2) {
+    transition-delay: 0.1s;
+}
+
+.scroll-hide:nth-child(3) {
+    transition-delay: 0.2s;
+}
+
+.scroll-hide:nth-child(4) {
+    transition-delay: 0.3s;
+}
+
+.scroll-hide:nth-child(5) {
+    transition-delay: 0.4s;
+}
+
+.scroll-hide:nth-child(6) {
+    transition-delay: 0.5s;
+}
+
+
+
+/* ################################################             Navbar Section                 ################################################# */
+
+.navbar {
+    width: calc(100% - 2rem);
+    margin: 0 1rem;
+    left: 0;
+    z-index: 90;
+    box-shadow: 0 2px 10px #bcc9da;
+}
+
+.nav a {
+    transition: all 0.2s ease-in-out;
+}
+
+.nav a:hover {
+    color: var(--themeBlue);
+}
+
+.nav a::before {
+    content: '';
+    display: block;
+    position: absolute;
+    left: -13px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--themeBlue);
+    padding: 0;
+    border-radius: 100%;
+    transition: padding 0.2s ease-in-out;
+}
+
+.nav a:hover::before {
+    padding: .25em;
+}
+
+.nav a.activeLink::before {
+    padding: .25em;
+}
+
+.activeLink {
+    color: #0085FF;
+}
+
+
+.hamburger,
+.hamburger *,
+.closeBtn {
+    display: none;
+}
+
+
+
+/* ################################################             Hero Section                 ################################################# */
+
+.hero{
+    background: url(../img/BG.png) 50%;
+    background-size: contain;
+}
+
+.hrFirst::before {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 40%;
+    bottom: 0;
+    border-radius: 50px;
+    background: #DFE2FF;
+}
+
+.heroSect:nth-child(2) ul li:nth-child(2) {
+    border: 1px solid var(--themeBlue);
+}
+
+.heroSect:nth-child(2) ul li:nth-child(2) span{
+    position: absolute;
+    width: 1.8em;
+    height: 1.8em;
+    border-radius: 100%;
+    background: var(--themeBlue);
+}
+
+.heroSect:nth-child(2) ul li:nth-child(2) span:nth-child(2){
+    top: -1.35em;
+    left: -1.35em;
+}
+
+.heroSect:nth-child(2) ul li:nth-child(2) span:nth-child(3){
+    top: -1.35em;
+    right: -1.35em;
+}
+
+.heroSect:nth-child(2) ul li:nth-child(2) span:nth-child(4){
+    bottom: -1.35em;
+    left: -1.35em;
+}
+
+.heroSect:nth-child(2) ul li:nth-child(2) span:nth-child(5){
+    bottom: -1.35em;
+    right: -1.35em;
+}
+
+.arrow-icon {
+    border: 1px solid var(--themeBlue);
+}
+
+.heroProject li img{
+    width: 100%;
+    height: 100%;
+    transform: scale(1);
+    transition: all 0.2s ease-in-out;
+}
+
+.heroProject li img:hover{
+    transform: scale(0.9);
+}
+
+
+
+/* ################################################             Service Section                 ################################################# */
+
+.serviceLeft {
+    background: url(../img/ui-ux.png) no-repeat left top 1rem, url(../img/BG.png) 50%;
+    background-size: 20rem , contain;
+    background-color: white;
+}
+
+.serviceLeft ul:last-child li:nth-child(odd) {
+    transform: rotate(-3deg);
+}
+
+.serviceLeft ul:last-child li:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.serviceCard li:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    z-index: -4;
+    background: var(--lightColor);
+}
+
+.serviceCard li:after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0%;
+    transform: scaleX(0);
+    display: block;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    background: var(--themeBlue);
+    transform-origin: right;
+    transition: transform 0.4s ease-in-out;
+}
+
+.serviceCard li:hover:after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.serviceCard li:hover * {
+    transition: color 0.4s ease-in-out;
+}
+
+.serviceCard li:hover * {
+    color: var(--lightColor);
+}
+
+
+
+/* ################################################             About Section                 ################################################# */
+
+.aboutInfo {
+    background: url(../img/about-bg.png) no-repeat left bottom , url(../img/BG.png) 50%;
+    background-size: 650px , contain;
+}
+
+
+
+/* ################################################             Work Section                 ################################################# */
+
+.workIntro {
+    grid-template-columns: calc(65% - 5rem) 35%;
+    gap: 5rem;
+}
+
+.work .project{
+    background: url(../img/project_bg.png) repeat;
+    background-size: contain;
+    background-color: #DFE2FF;
+}
+
+.work .workoutro {
+    background: linear-gradient(rgba(0, 0, 0, 0.30), rgba(0, 0, 0, 0.50)), url(../img/work_bg.gif) no-repeat center;
+    background-size: cover;
+}
+
+.workoutro ul li:first-child {
+    width: 60%;
+}
+
+.workoutro ul li:last-child {
+    width: 30%;
+    align-self: flex-end;
+}
+
+.workCard ul li ul li:first-child {
+    grid-template-columns: calc(60% - 2rem) 40%;
+}
+
+.workCard ul li ul li:last-child {
+    grid-template-columns: 40% calc(60% - 2rem);
+}
+
+.figmaIcon {
+    border: 1px solid var(--lightColor);
+    border-radius: 10px;
+}
+
+
+
+/* ################################################             Pricing Section                 ################################################# */
+
+.pricing .wrapper button.myBtn {
+    font-size: 1.6rem;
+}
+
+.pricing .wrapper button.myBtnSec {
+    background: transparent;
+}
+
+
+
+/* ################################################             Testimonial Section                 ################################################# */
+
+.testimonial{
+    margin-bottom: calc((-24px) - 0.6rem);
+}
+
+.testimonial .swiper .swiper-pagination-clickable{
+    width: max-content;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #F3F6FB;
+    position: absolute;
+    border-radius: 0 0 13px 13px;
+    padding: 0.3rem 1rem;
+}
+
+.testimonial .swiper .swiper-pagination-clickable .swiper-pagination-bullet {
+    background: transparent;
+    border: 2px solid var(--themeBlue);
+    border-radius: 1.2rem;
+    width: 1.2rem;
+    height: 1.2rem;
+    opacity: 0.85;
+    transition: all 0.3s ease-in-out;
+}
+
+.testimonial .swiper .swiper-pagination-clickable .swiper-pagination-bullet-active {
+    background: var(--themeBlue);
+    width: 4rem;
+}
+
+
+
+/* ################################################             Footer Section                 ################################################# */
+
+.footer {
+    background: url(../img/footer.png) 50%;
+    background-size: contain;
+    background-color: #DFE2FF;
+}
+
+.footer ul li:last-child {
+    width: 65%;
+}
+
+.footer ul li:first-child {
+    width: 30%;
+    align-self: flex-end;
+}
